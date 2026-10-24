@@ -45,3 +45,4 @@ link) and run:
 - Logged into the PWA (session cookie needed to fetch `/dictations/<id>/stream-audio`)
 - Chrome ≥ 111 (MV3 service worker)"# medical-transcriber-ext" 
 "# medical-transcriber-ext" 
+"# medical-transcriber-ext" 
