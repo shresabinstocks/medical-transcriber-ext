@@ -1,0 +1,15 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Build artifacts (none expected, but defensive)
+*.zip
+*.crx
+*.pem
+
+# Logs
+*.log

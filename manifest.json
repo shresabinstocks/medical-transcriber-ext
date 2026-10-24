@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "Medical Transcriber — Bridge Ingest",
+  "version": "1.0.0",
+  "description": "Fetches dictation audio from the current PWA page, sends it to the local ASR bridge, and injects the transcript into the editor. Does not save.",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "host_permissions": [
+    "ws://localhost:8765/*",
+    "https://*.trycloudflare.com/*",
+    "http://localhost/*",
+    "http://127.0.0.1/*"
+  ],
+  "action": {
+    "default_title": "Medical Transcriber",
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.trycloudflare.com/*",
+        "http://localhost/*",
+        "http://127.0.0.1/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
