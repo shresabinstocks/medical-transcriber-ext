@@ -44,3 +44,4 @@ link) and run:
 - Local ASR bridge running on `ws://localhost:8765/ingest`
 - Logged into the PWA (session cookie needed to fetch `/dictations/<id>/stream-audio`)
 - Chrome ≥ 111 (MV3 service worker)"# medical-transcriber-ext" 
+"# medical-transcriber-ext" 
